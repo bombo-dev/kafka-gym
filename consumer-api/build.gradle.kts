@@ -1,0 +1,3 @@
+dependencies {
+    implementation("org.apache.kafka:kafka-clients:4.1.0")
+}
